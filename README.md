@@ -1,0 +1,106 @@
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8AFC8,50:B68ACB,100:65518D&height=200&section=header&text=Poorvi%20Sachin%20Tantri&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20MCA%20Student%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=15" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=DDA6CE&center=true&vCenter=true&width=550&lines=Hello%2C+welcome+to+my+GitHub!+%E2%9C%A8;Building+ideas+into+applications;Exploring+Python+%26+AI%2FML;Learning+something+new+every+day!" />
+
+</div>
+
+---
+
+## ✿ About Me
+
+Hey! I'm **Poorvi**, an MCA student passionate about technology, programming and building meaningful applications.
+
+- 🎓 MCA Student at PES University
+- 💻 Interested in Software Development and AI/ML
+- 🐍 Exploring Python, Flutter and application development
+- 🤖 Learning about Generative AI and Prompt Engineering
+- ☁️ Exploring Cloud Computing
+- ✨ Always curious, always learning!
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,dart,js,c,html,css" />
+
+### Frameworks & Development
+<img src="https://skillicons.dev/icons?i=flutter,firebase,mongodb,postgres,git,github,vscode" />
+
+### Exploring
+<img src="https://skillicons.dev/icons?i=aws,linux" />
+
+</div>
+
+---
+
+## 🌷 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">🎉 Event Buddy</h3>
+<p align="center">A cross-platform event management application built using Flutter and Firebase.</p>
+<p align="center"><a href="https://github.com/poorvi-sachin/Event-Buddy">View Project →</a></p>
+</td>
+<td width="50%">
+<h3 align="center">📚 EduTrack</h3>
+<p align="center">An educational project built using Python.</p>
+<p align="center"><a href="https://github.com/poorvi-sachin/EduTrack">View Project →</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3 align="center">💰 Expense Tracker</h3>
+<p align="center">A simple web-based expense tracker built using HTML, CSS and JavaScript.</p>
+<p align="center"><a href="https://github.com/poorvi-sachin/expense-tracker">View Project →</a></p>
+</td>
+<td width="50%">
+<h3 align="center">✨ More Coming Soon</h3>
+<p align="center">Experimenting, learning and working on new ideas.</p>
+<p align="center">Stay tuned!</p>
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=poorvi-sachin&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvi-sachin&layout=compact&theme=rose_pine&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=poorvi-sachin&theme=rose-pine&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect!
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/poorvi-sachin-tantri-363299286/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-B68ACB?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/poorvi-sachin">
+<img src="https://img.shields.io/badge/GitHub-Follow-65518D?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<div align="center">
+
+### ✨ "Turning curiosity into code, one project at a time." ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:65518D,50:B68ACB,100:E8AFC8&height=100&section=footer" width="100%" />
+
+</div>
