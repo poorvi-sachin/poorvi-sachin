@@ -10,14 +10,13 @@
 
 ## ✿ About Me
 
-Hey! I'm **Poorvi**, an MCA student passionate about technology, programming and building meaningful applications.
+Hey! I'm **Poorvi**, a developer and MCA student passionate about building applications and exploring emerging technologies.
 
-- 🎓 MCA Student at PES University
-- 💻 Interested in Software Development and AI/ML
-- 🐍 Exploring Python, Flutter and application development
-- 🤖 Learning about Generative AI and Prompt Engineering
-- ☁️ Exploring Cloud Computing
-- ✨ Always curious, always learning!
+- 💻 Interested in software development and problem-solving
+- 🐍 Working with Python, Flutter and Firebase
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- ☁️ Learning about cloud technologies
+- ✨ Building projects and continuously expanding my skills
 
 ---
 
@@ -26,12 +25,18 @@ Hey! I'm **Poorvi**, an MCA student passionate about technology, programming and
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,dart,js,c,html,css" />
+<img src="https://skillicons.dev/icons?i=python,dart,c,js" />
 
 ### Frameworks & Development
-<img src="https://skillicons.dev/icons?i=flutter,firebase,mongodb,postgres,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=flutter,firebase" />
 
-### Exploring
+### Databases
+<img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+### Currently Exploring
 <img src="https://skillicons.dev/icons?i=aws,linux" />
 
 </div>
