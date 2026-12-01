@@ -43,11 +43,54 @@ Hey! I'm **Poorvi**, a developer and MCA student passionate about building appli
 
 ---
 
+
 ## 🌷 Featured Projects
 
-\<table> \<tr> \<td width="50%"> \<h3 align="center">🎉 Event Buddy\</h3> \<p align="center">A cross-platform event management application built using Flutter and Firebase.\</p> \<p align="center">\<a href="[https://github.com/poorvi-sachin/Event-Buddy](https://github.com/poorvi-sachin/Event-Buddy)">View Project →\</a>\</p> \</td> \<td width="50%"> \<h3 align="center">📚 EduTrack\</h3> \<p align="center">An educational project built using Python.\</p> \<p align="center">\<a href="[https://github.com/poorvi-sachin/EduTrack](https://github.com/poorvi-sachin/EduTrack)">View Project →\</a>\</p> \</td> \</tr>
+<table>
+<tr>
+<td width="50%" align="center">
 
-\<tr> \<td width="50%"> \<h3 align="center">💰 Expense Tracker\</h3> \<p align="center">A simple web-based expense tracker built using HTML, CSS and JavaScript.\</p> \<p align="center">\<a href="[https://github.com/poorvi-sachin/expense-tracker](https://github.com/poorvi-sachin/expense-tracker)">View Project →\</a>\</p> \</td> \<td width="50%"> \<h3 align="center">🎤 Voice Decibel Calculator\</h3> \<p align="center">A web-based application that uses microphone input to estimate sound levels and display decibel readings.\</p> \<p align="center">Python | HTML | CSS | JavaScript\</p> \<p align="center">\<a href="[https://github.com/poorvi-sachin/voice-decibel-calculator](https://github.com/poorvi-sachin/voice-decibel-calculator)">View Project →\</a>\</p> \</td> \</tr> \</table>
+### 🎉 Event Buddy
+
+A cross-platform event management application built using Flutter and Firebase.
+
+[View Project →](https://github.com/poorvi-sachin/Event-Buddy)
+
+</td>
+<td width="50%" align="center">
+
+### 📚 EduTrack
+
+An educational project built using Python.
+
+[View Project →](https://github.com/poorvi-sachin/EduTrack)
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 💰 Expense Tracker
+
+A simple web-based expense tracker built using HTML, CSS and JavaScript.
+
+[View Project →](https://github.com/poorvi-sachin/expense-tracker)
+
+</td>
+<td width="50%" align="center">
+
+### 🎤 Voice Decibel Calculator
+
+A web-based application that uses microphone input to estimate sound levels and display decibel readings.
+
+**Python | HTML | CSS | JavaScript**
+
+[View Project →](https://github.com/poorvi-sachin/voice-decibel-calculator)
+
+</td>
+</tr>
+</table>
+
 
 
 ---
