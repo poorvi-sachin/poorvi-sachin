@@ -46,6 +46,7 @@ Hey! I'm **Poorvi**, a developer and MCA student passionate about building appli
 
 ## 🌷 Featured Projects
 
+
 <table>
 <tr>
 <td width="50%" align="center">
@@ -67,6 +68,7 @@ An educational project built using Python.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
@@ -88,8 +90,10 @@ A web-based application that uses microphone input to estimate sound levels and 
 [View Project →](https://github.com/poorvi-sachin/voice-decibel-calculator)
 
 </td>
+</tr>
 
-<td width="50%" align="center">
+<tr>
+<td colspan="2" align="center">
 
 ### 🔐 Password Generator
 
@@ -102,6 +106,7 @@ A simple password generation tool that creates random, secure passwords with cus
 </td>
 </tr>
 </table>
+
 
 
 
