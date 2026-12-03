@@ -88,6 +88,18 @@ A web-based application that uses microphone input to estimate sound levels and 
 [View Project →](https://github.com/poorvi-sachin/voice-decibel-calculator)
 
 </td>
+
+<td width="50%" align="center">
+
+### 🔐 Password Generator
+
+A simple password generation tool that creates random, secure passwords with customizable length and character options.
+
+**Python | HTML | CSS | JavaScript**
+
+[View Project →](https://github.com/poorvi-sachin/password-generator)
+
+</td>
 </tr>
 </table>
 
