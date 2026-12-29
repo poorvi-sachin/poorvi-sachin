@@ -25,12 +25,10 @@ Hey! I'm **Poorvi**, a developer and MCA student passionate about building appli
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,dart,c,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,java,dart,c,js,html,css" />
 
 ### Frameworks & Development
-<img src="https://skillicons.dev/icons?i=flutter,firebase" />
-<br/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=flask,flutter,firebase" />
 
 ### Databases
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite" />
@@ -115,6 +113,20 @@ A web app to track daily habits, streaks, completion percentages and weekly prog
 **Python | SQLite | Streamlit**
 
 [View Project →](https://github.com/poorvi-sachin/habit-tracker)
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+### 📝 Sticky Notes
+
+A colorful notes app to create, edit and delete notes, saved in the browser.
+
+**HTML | CSS | JavaScript**
+
+[View Project →](https://github.com/poorvi-sachin/sticky-notes)
 
 </td>
 </tr>
