@@ -129,9 +129,9 @@ A web app to track daily habits, streaks, completion percentages and weekly prog
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=poorvi-sachin&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=poorvi-sachin&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poorvi-sachin&layout=compact&theme=rose_pine&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=poorvi-sachin&layout=compact&theme=rose_pine&hide_border=true" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=poorvi-sachin&theme=rose-pine&hide_border=true" />
 
