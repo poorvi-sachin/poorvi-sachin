@@ -25,13 +25,15 @@ Hey! I'm **Poorvi**, a developer and MCA student passionate about building appli
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,dart,c,js" />
+<img src="https://skillicons.dev/icons?i=python,dart,c,js,html,css" />
 
 ### Frameworks & Development
 <img src="https://skillicons.dev/icons?i=flutter,firebase" />
+<br/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 
 ### Databases
-<img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite" />
 
 ### Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
@@ -93,7 +95,7 @@ A web-based application that uses microphone input to estimate sound levels and 
 </tr>
 
 <tr>
-<td colspan="2" align="center">
+<td width="50%" align="center">
 
 ### 🔐 Password Generator
 
@@ -102,6 +104,17 @@ A simple password generation tool that creates random, secure passwords with cus
 **Python | HTML | CSS | JavaScript**
 
 [View Project →](https://github.com/poorvi-sachin/password-generator)
+
+</td>
+<td width="50%" align="center">
+
+### ✅ Habit Tracker
+
+A web app to track daily habits, streaks, completion percentages and weekly progress.
+
+**Python | SQLite | Streamlit**
+
+[View Project →](https://github.com/poorvi-sachin/habit-tracker)
 
 </td>
 </tr>
